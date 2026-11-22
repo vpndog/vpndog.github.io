@@ -176,19 +176,9 @@
     </div>
 <h4>FAQ</h4>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Nekobox 是否支持多客户端同时管理节点？</h5></div>
+    <div class="panel-heading"><h5>Sing-box 的策略组如何实现按域名分流？</h5></div>
     <div class="panel-body">
-        支持。Nekobox 可以独立管理多个客户端，如 Shadowsocks 和 Clash 节点，互不干扰。结合策略组，可实现多客户端流量分流和网络优化，提高便利性和效率。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Trojan-Go 是否支持 WebSocket？</h5></div>
-    <div class="panel-body">
-        Trojan-Go 增强了原版 Trojan，支持 WebSocket、gRPC 等多种传输方式。通过这些传输层协议，可在伪装网站下运行代理服务，提高隐蔽性和灵活性。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Nekoray 的节点订阅更新是否可定时执行？</h5></div>
-    <div class="panel-body">
-        是的。Nekoray 可以设置订阅更新频率，如每天或每小时。程序会自动下载更新节点并替换旧节点，保证用户始终使用最新线路。<hr />    </div>
+        Sing-box 支持根据域名规则匹配流量，将不同网站或应用流量分配到指定节点。结合策略组自动切换低延迟节点，可优化访问速度，保证网络稳定性和流畅体验。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>V2RayN 与 WinXray 哪个更易用？</h5></div>
@@ -201,19 +191,14 @@
         WinXray 是一款基于 V2Ray 核心的 Windows 客户端，界面直观，支持 VMess、VLess、Trojan、Shadowsocks 等多协议。它提供一键导入订阅、节点测速、自动分流等功能，是适合初学者和进阶用户的图形化代理工具。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Potatso Lite 支持手动和二维码导入节点吗？</h5></div>
-    <div class="panel-body">
-        支持。用户可以手动添加节点信息，或者通过扫描节点二维码导入节点。虽然不支持自动订阅更新，但足够满足轻量用户对节点管理和分流的需求。<hr />    </div>
-</div>
-<div class="panel panel-default">
     <div class="panel-heading"><h5>V2Ray 策略组如何根据延迟自动切换节点？</h5></div>
     <div class="panel-body">
         策略组会根据节点延迟和丢包率选择最佳节点。结合路由规则，可保证国内流量直连、海外流量走最优节点，提高访问速度和连接稳定性，优化整体网络体验。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Nekobox 是否支持多客户端节点管理？</h5></div>
+    <div class="panel-heading"><h5>Nekobox 是否支持多客户端同时管理节点？</h5></div>
     <div class="panel-body">
-        支持。Nekobox 可以独立管理 Shadowsocks、Clash 等客户端节点，互不干扰。结合策略组，可实现多客户端流量分流和网络优化，提高节点管理效率和使用便利性。<hr />    </div>
+        支持。Nekobox 可以独立管理多个客户端，如 Shadowsocks 和 Clash 节点，互不干扰。结合策略组，可实现多客户端流量分流和网络优化，提高便利性和效率。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Shadowrocket 节点延迟排序如何提高稳定性？</h5></div>
@@ -221,9 +206,24 @@
         Shadowrocket 测试节点延迟和丢包率，将低延迟节点优先使用。结合策略组和规则文件，可保证网页、视频和游戏流量通过最优节点，提高连接稳定性和访问速度。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Sing-box 的策略组如何实现按域名分流？</h5></div>
+    <div class="panel-heading"><h5>Potatso Lite 支持手动和二维码导入节点吗？</h5></div>
     <div class="panel-body">
-        Sing-box 支持根据域名规则匹配流量，将不同网站或应用流量分配到指定节点。结合策略组自动切换低延迟节点，可优化访问速度，保证网络稳定性和流畅体验。    </div>
+        支持。用户可以手动添加节点信息，或者通过扫描节点二维码导入节点。虽然不支持自动订阅更新，但足够满足轻量用户对节点管理和分流的需求。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Trojan-Go 是否支持 WebSocket？</h5></div>
+    <div class="panel-body">
+        Trojan-Go 增强了原版 Trojan，支持 WebSocket、gRPC 等多种传输方式。通过这些传输层协议，可在伪装网站下运行代理服务，提高隐蔽性和灵活性。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Nekoray 的节点订阅更新是否可定时执行？</h5></div>
+    <div class="panel-body">
+        是的。Nekoray 可以设置订阅更新频率，如每天或每小时。程序会自动下载更新节点并替换旧节点，保证用户始终使用最新线路。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Nekobox 是否支持多客户端节点管理？</h5></div>
+    <div class="panel-body">
+        支持。Nekobox 可以独立管理 Shadowsocks、Clash 等客户端节点，互不干扰。结合策略组，可实现多客户端流量分流和网络优化，提高节点管理效率和使用便利性。    </div>
 </div>
 <div class="panel panel-default mt-5">
     <div class="panel-heading">
@@ -271,16 +271,16 @@
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
-                        <li class="py-2"><a href="/free-nodes/2026-11-4-vpn-free.htm" title="VPN狗 | 11月4日20.7M/S|免费VPN/Trojan节点/V2ray节点/Singbox节点/Shadowrocket节点/Clash节点/SSR节点免费节点链接地址">VPN狗 | 11月4日20.7M/S|免费VPN/Trojan节点/V2ray节点/Singbox节点/Shadowrocket节点/Clash节点/SSR节点免费节点链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-30-top-vpn-node.htm" title="VPN狗 | 10月30日18.2M/S|免费VPN/Shadowrocket节点/Clash节点/SSR节点/Trojan节点/Singbox节点/V2ray节点免费节点链接地址">VPN狗 | 10月30日18.2M/S|免费VPN/Shadowrocket节点/Clash节点/SSR节点/Trojan节点/Singbox节点/V2ray节点免费节点链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-22-top-vpn-node.htm" title="VPN狗 | 10月22日18.4M/S|免费VPN/Singbox节点/Shadowrocket节点/Trojan节点/Clash节点/SSR节点/V2ray节点免费节点链接地址">VPN狗 | 10月22日18.4M/S|免费VPN/Singbox节点/Shadowrocket节点/Trojan节点/Clash节点/SSR节点/V2ray节点免费节点链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-8-vpn-free.htm" title="VPN狗 | 11月8日18.1M/S|免费VPN/Trojan节点/Clash节点/Singbox节点/Shadowrocket节点/V2ray节点/SSR节点免费节点链接地址">VPN狗 | 11月8日18.1M/S|免费VPN/Trojan节点/Clash节点/Singbox节点/Shadowrocket节点/V2ray节点/SSR节点免费节点链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-20-free-node-subscribe.htm" title="VPN狗 | 10月20日19.2M/S|免费VPN/Singbox节点/Clash节点/SSR节点/Shadowrocket节点/V2ray节点/Trojan节点免费节点链接地址">VPN狗 | 10月20日19.2M/S|免费VPN/Singbox节点/Clash节点/SSR节点/Shadowrocket节点/V2ray节点/Trojan节点免费节点链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/top-vpn-2026-10-17.htm" title="VPN狗 | 10月17日18.4M/S|免费VPN/Clash节点/Singbox节点/Trojan节点/Shadowrocket节点/SSR节点/V2ray节点免费节点链接地址">VPN狗 | 10月17日18.4M/S|免费VPN/Clash节点/Singbox节点/Trojan节点/Shadowrocket节点/SSR节点/V2ray节点免费节点链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-24-top-vpn-node.htm" title="VPN狗 | 10月24日20.6M/S|免费VPN/Trojan节点/SSR节点/V2ray节点/Shadowrocket节点/Singbox节点/Clash节点免费节点链接地址">VPN狗 | 10月24日20.6M/S|免费VPN/Trojan节点/SSR节点/V2ray节点/Shadowrocket节点/Singbox节点/Clash节点免费节点链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-16-vpn-free.htm" title="VPN狗 | 10月16日18M/S|免费VPN/SSR节点/Trojan节点/Clash节点/V2ray节点/Singbox节点/Shadowrocket节点免费节点链接地址">VPN狗 | 10月16日18M/S|免费VPN/SSR节点/Trojan节点/Clash节点/V2ray节点/Singbox节点/Shadowrocket节点免费节点链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/top-vpn-2026-10-31.htm" title="VPN狗 | 10月31日19.6M/S|免费VPN/SSR节点/Clash节点/Trojan节点/Singbox节点/Shadowrocket节点/V2ray节点免费节点链接地址">VPN狗 | 10月31日19.6M/S|免费VPN/SSR节点/Clash节点/Trojan节点/Singbox节点/Shadowrocket节点/V2ray节点免费节点链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-10-14-node-share.htm" title="VPN狗 | 10月14日18.3M/S|免费VPN/Trojan节点/SSR节点/Clash节点/Singbox节点/Shadowrocket节点/V2ray节点免费节点链接地址">VPN狗 | 10月14日18.3M/S|免费VPN/Trojan节点/SSR节点/Clash节点/Singbox节点/Shadowrocket节点/V2ray节点免费节点链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-10-28-vpn-proxy.htm" title="VPN狗 | 10月28日20.2M/S|免费VPN/SSR节点/Trojan节点/V2ray节点/Shadowrocket节点/Singbox节点/Clash节点免费节点链接地址">VPN狗 | 10月28日20.2M/S|免费VPN/SSR节点/Trojan节点/V2ray节点/Shadowrocket节点/Singbox节点/Clash节点免费节点链接地址</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-11-5.htm" title="VPN狗 | 11月5日19.1M/S|免费VPN/Clash节点/Shadowrocket节点/V2ray节点/Singbox节点/SSR节点/Trojan节点免费节点链接地址">VPN狗 | 11月5日19.1M/S|免费VPN/Clash节点/Shadowrocket节点/V2ray节点/Singbox节点/SSR节点/Trojan节点免费节点链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/vpn-github-2026-11-17.htm" title="VPN狗 | 11月17日18.2M/S|免费VPN/V2ray节点/Clash节点/SSR节点/Trojan节点/Singbox节点/Shadowrocket节点免费节点链接地址">VPN狗 | 11月17日18.2M/S|免费VPN/V2ray节点/Clash节点/SSR节点/Trojan节点/Singbox节点/Shadowrocket节点免费节点链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-10-22-top-vpn-node.htm" title="VPN狗 | 10月22日18.4M/S|免费VPN/Singbox节点/Shadowrocket节点/Trojan节点/Clash节点/SSR节点/V2ray节点免费节点链接地址">VPN狗 | 10月22日18.4M/S|免费VPN/Singbox节点/Shadowrocket节点/Trojan节点/Clash节点/SSR节点/V2ray节点免费节点链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-10-25.htm" title="VPN狗 | 10月25日19.4M/S|免费VPN/SSR节点/Singbox节点/Clash节点/Shadowrocket节点/Trojan节点/V2ray节点免费节点链接地址">VPN狗 | 10月25日19.4M/S|免费VPN/SSR节点/Singbox节点/Clash节点/Shadowrocket节点/Trojan节点/V2ray节点免费节点链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/top-vpn-2026-11-19.htm" title="VPN狗 | 11月19日22.2M/S|免费VPN/V2ray节点/Shadowrocket节点/Clash节点/Trojan节点/Singbox节点/SSR节点免费节点链接地址">VPN狗 | 11月19日22.2M/S|免费VPN/V2ray节点/Shadowrocket节点/Clash节点/Trojan节点/Singbox节点/SSR节点免费节点链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-10-29.htm" title="VPN狗 | 10月29日22.1M/S|免费VPN/Trojan节点/V2ray节点/Shadowrocket节点/Clash节点/SSR节点/Singbox节点免费节点链接地址">VPN狗 | 10月29日22.1M/S|免费VPN/Trojan节点/V2ray节点/Shadowrocket节点/Clash节点/SSR节点/Singbox节点免费节点链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/mianfei-vpn-2026-11-7.htm" title="VPN狗 | 11月7日20.6M/S|免费VPN/V2ray节点/Trojan节点/Singbox节点/SSR节点/Clash节点/Shadowrocket节点免费节点链接地址">VPN狗 | 11月7日20.6M/S|免费VPN/V2ray节点/Trojan节点/Singbox节点/SSR节点/Clash节点/Shadowrocket节点免费节点链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-2-top-vpn-node.htm" title="VPN狗 | 11月2日21.8M/S|免费VPN/Shadowrocket节点/V2ray节点/SSR节点/Clash节点/Trojan节点/Singbox节点免费节点链接地址">VPN狗 | 11月2日21.8M/S|免费VPN/Shadowrocket节点/V2ray节点/SSR节点/Clash节点/Trojan节点/Singbox节点免费节点链接地址</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -292,7 +292,7 @@
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">15</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
+                <h4><span class="badge" style="float: right;">22</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
             </li>
                         <li class="py-2">
                 <h4><span class="badge" style="float: right;">21</span> <a href="/date/2026-10/" title="2026-10 归档">2026-10</a></h4>
